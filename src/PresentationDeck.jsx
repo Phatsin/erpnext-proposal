@@ -4,7 +4,7 @@ import {
     ChevronLeft, ChevronRight, ChevronDown, ChevronUp, MessageSquare,
     
     // สัญลักษณ์ทั่วไป
-    Check, X, AlertTriangle, TrendingUp, Zap, Lock, Settings, Globe, Server, Rocket, PieChart, PenTool, Scale, Printer, Headphones, ShieldCheck,
+    Check, X, AlertTriangle, TrendingUp, Zap, Lock, Settings, Globe, Server, Rocket, PieChart, PenTool, Scale, Printer, Headphones, ShieldCheck, GraduationCap, BookOpen, Video, Github, Facebook,
     
     // โมดูลต่างๆ
     Users, FileText, ShoppingCart, Briefcase, Package, Database, 
@@ -17,107 +17,109 @@ const PresentationDeck = () => {
     const [showMenu, setShowMenu] = useState(false);
 
     const slides = [
+
     // Slide 1: Title (The WOW Opening)
     {
-    title: "ERPNext Proposal",
-    subtitle: "The Operating System for Business",
-    explanation: "เปิดตัว: เน้นความทันสมัย และสื่อสารว่านี่คือ 'ระบบปฏิบัติการ' ที่เราปรับแต่งเองได้โดยไม่ต้องใช้ Programmer",
-    detailedExplanation: `
-        <strong>Key Message:</strong><br/>
-        เปลี่ยนภาพจำของ ERP ที่ดู "แก่-ยาก-แพง" ให้กลายเป็น "ทันสมัย-ยืดหยุ่น-คุ้มค่า"<br/><br/>
-        
-        <strong>3 คำที่ต้องเสนอ (Power Words):</strong><br/>
-        1. <strong>Freedom:</strong> อิสระจากค่า License และ Vendor Lock-in<br/>
-        2. <strong>Control:</strong> ข้อมูลเป็นของเรา 100%<br/>
-        3. <strong>Agility:</strong> ปรับแต่งหน้าจอและ Workflow ได้เอง (Low-Code) ไม่ต้องรอ IT <br/><br/>
-        
-        <strong>Opening Hook:</strong> "ไม่ใช่แค่ Software แต่เป็น 'อิสรภาพ' ในการบริหารธุรกิจ ที่เรากำหนดเองได้"
-    `,
-    content: (
-        <div className="flex flex-col items-center justify-center h-full relative overflow-hidden px-4">
-        
-        {/* Background Decor */}
-        <div className="absolute top-0 left-0 w-48 h-48 md:w-64 md:h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
-        <div className="absolute bottom-0 right-0 w-48 h-48 md:w-64 md:h-64 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse delay-1000"></div>
-
-        {/* Main Content */}
-        <div className="relative z-10 text-center space-y-4 md:space-y-6 max-w-5xl w-full">
+        title: "ERPNext Proposal",
+        subtitle: "The Operating System for Business",
+        explanation: "เปิดตัว: เน้นความทันสมัย นี่คือ 'ระบบปฏิบัติการ' ที่เราปรับแต่งเองได้โดยไม่ต้องใช้ Programmer",
+        detailedExplanation: `
+            <strong>Key Message:</strong><br/>
+            เปลี่ยนภาพจำของ ERP ที่ดู "แก่-ยาก-แพง" ให้กลายเป็น "ทันสมัย-ยืดหยุ่น-คุ้มค่า"<br/>
             
-            {/* Logo Area */}
-            <div className="relative group cursor-pointer mb-4 md:mb-6 transform hover:scale-105 transition-all duration-500 scale-90 md:scale-100">
-                <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-full blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
-                <div className="relative px-6 py-4 md:px-8 md:py-6 bg-white ring-1 ring-gray-900/5 rounded-full flex items-center justify-center space-x-4 md:space-x-6 shadow-2xl">
-                    <div className="relative">
-                        <div className="absolute inset-0 bg-blue-100 rounded-full filter blur-md opacity-0 group-hover:opacity-50 transition-opacity"></div>
-                        <Globe size={40} className="text-blue-600 relative z-10 animate-[spin_10s_linear_infinite] md:w-12 md:h-12" />
-                    </div>
-                    <div className="flex flex-col items-center justify-center">
-                        <Zap size={24} className="text-yellow-500 animate-bounce drop-shadow-md md:w-8 md:h-8" />
-                    </div>
-                    <div className="relative">
-                        <div className="absolute inset-0 bg-purple-100 rounded-full filter blur-md opacity-0 group-hover:opacity-50 transition-opacity"></div>
-                        <Server size={40} className="text-purple-600 relative z-10 animate-pulse md:w-12 md:h-12" />
+            <strong>3 Power Words:</strong><br/>
+            1. <strong>Freedom:</strong> อิสระจากค่า License และ Vendor Lock-in<br/>
+            2. <strong>Control:</strong> ข้อมูลเป็นของเรา 100%<br/>
+            3. <strong>Agility:</strong> ปรับแต่งหน้าจอและ Workflow ได้เอง (Low-Code) ไม่ต้องรอ IT <br/><br/>
+            
+            <strong>Opening Hook:</strong> "ไม่ใช่แค่ Software แต่เป็น 'อิสรภาพ' ในการบริหารธุรกิจ ที่เรากำหนดเองได้"
+        `,
+        content: (
+            // แก้ไข: ใช้ min-h-full, justify-center, และ pb-20 เพื่อรองรับ Mobile Scrolling
+            <div className="flex flex-col items-center justify-center min-h-full relative overflow-hidden px-4 pb-20 pt-4 md:pt-0">
+            
+            {/* Background Decor */}
+            <div className="absolute top-0 left-0 w-48 h-48 md:w-64 md:h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse pointer-events-none"></div>
+            <div className="absolute bottom-0 right-0 w-48 h-48 md:w-64 md:h-64 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse delay-1000 pointer-events-none"></div>
+
+            {/* Main Content */}
+            <div className="relative z-10 text-center space-y-4 md:space-y-6 max-w-5xl w-full">
+                
+                {/* Logo Area */}
+                <div className="relative group cursor-pointer mb-4 md:mb-6 transform hover:scale-105 transition-all duration-500 scale-90 md:scale-100">
+                    <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-full blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
+                    <div className="relative px-6 py-4 md:px-8 md:py-6 bg-white ring-1 ring-gray-900/5 rounded-full flex items-center justify-center space-x-4 md:space-x-6 shadow-2xl">
+                        <div className="relative">
+                            <div className="absolute inset-0 bg-blue-100 rounded-full filter blur-md opacity-0 group-hover:opacity-50 transition-opacity"></div>
+                            <Globe size={40} className="text-blue-600 relative z-10 animate-[spin_10s_linear_infinite] md:w-12 md:h-12" />
+                        </div>
+                        <div className="flex flex-col items-center justify-center">
+                            <Zap size={24} className="text-yellow-500 animate-bounce drop-shadow-md md:w-8 md:h-8" />
+                        </div>
+                        <div className="relative">
+                            <div className="absolute inset-0 bg-purple-100 rounded-full filter blur-md opacity-0 group-hover:opacity-50 transition-opacity"></div>
+                            <Server size={40} className="text-purple-600 relative z-10 animate-pulse md:w-12 md:h-12" />
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            {/* Headline */}
-            <div className="space-y-2 px-2">
-                <h1 className="text-4xl sm:text-6xl md:text-8xl font-extrabold tracking-tight">
-                    <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 bg-clip-text text-transparent bg-300% animate-gradient">
-                    ERPNext
+                {/* Headline */}
+                <div className="space-y-2 px-2">
+                    <h1 className="text-4xl sm:text-6xl md:text-8xl font-extrabold tracking-tight">
+                        <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 bg-clip-text text-transparent bg-300% animate-gradient">
+                        ERPNext
+                        </span>
+                    </h1>
+                    <p className="text-lg md:text-3xl text-gray-600 font-light">
+                        ระบบบริหารธุรกิจครบวงจร <span className="font-semibold text-gray-800 block md:inline mt-1 md:mt-0">ที่เรากำหนดเองได้</span>
+                    </p>
+                </div>
+
+                {/* Module Pills */}
+                <div className="flex flex-wrap justify-center gap-2 py-2 px-2">
+                {["บัญชี", "สต๊อก", "CRM", "ผลิต", "HR", "เว็บไซต์"].map((mod, i) => (
+                    <span key={i} className="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-gray-200 rounded-full text-xs md:text-sm font-medium text-gray-600 shadow-sm hover:shadow-md hover:border-blue-300 hover:text-blue-600 transition-all cursor-default select-none whitespace-nowrap">
+                    {mod}
                     </span>
-                </h1>
-                <p className="text-lg md:text-3xl text-gray-600 font-light">
-                    ระบบบริหารธุรกิจครบวงจร <span className="font-semibold text-gray-800 block md:inline mt-1 md:mt-0">ที่เรากำหนดเองได้</span>
-                </p>
-            </div>
+                ))}
+                </div>
 
-            {/* Module Pills */}
-            <div className="flex flex-wrap justify-center gap-2 py-2 px-2">
-            {["บัญชี", "สต๊อก", "CRM", "ผลิต", "HR", "เว็บไซต์"].map((mod, i) => (
-                <span key={i} className="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-gray-200 rounded-full text-xs md:text-sm font-medium text-gray-600 shadow-sm hover:shadow-md hover:border-blue-300 hover:text-blue-600 transition-all cursor-default select-none whitespace-nowrap">
-                {mod}
-                </span>
-            ))}
-            </div>
-
-            {/* Hero Card */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 mt-4 w-full px-2 md:px-0">
-                <div className="bg-gradient-to-br from-white to-blue-50 p-4 md:p-6 rounded-xl md:rounded-2xl shadow border border-blue-100 backdrop-blur-sm hover:shadow-lg transition-all group text-left flex md:block items-center md:items-start">
-                    <div className="flex items-center md:items-start w-full">
-                        <div className="bg-blue-600 text-white p-2 md:p-3 rounded-lg mr-3 md:mr-4 shadow-md group-hover:scale-110 transition-transform shrink-0">
-                            <ShieldCheck size={20} className="md:w-6 md:h-6" />
+                {/* Hero Card */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 mt-4 w-full px-2 md:px-0 shrink-0">
+                    <div className="bg-gradient-to-br from-white to-blue-50 p-4 md:p-6 rounded-xl md:rounded-2xl shadow border border-blue-100 backdrop-blur-sm hover:shadow-lg transition-all group text-left flex md:block items-center md:items-start">
+                        <div className="flex items-center md:items-start w-full">
+                            <div className="bg-blue-600 text-white p-2 md:p-3 rounded-lg mr-3 md:mr-4 shadow-md group-hover:scale-110 transition-transform shrink-0">
+                                <ShieldCheck size={20} className="md:w-6 md:h-6" />
+                            </div>
+                            <div>
+                                <h3 className="text-base md:text-lg font-bold text-gray-900 mb-0.5 md:mb-1">อิสระ 100%</h3>
+                                <p className="text-xs md:text-sm text-gray-600 leading-tight md:leading-relaxed">
+                                    Open Source เต็มรูปแบบ<br className="hidden md:block"/>
+                                    <span className="text-blue-700 font-semibold block md:inline mt-0.5 md:mt-0">ไม่มีค่า License & Vendor Lock-in</span>
+                                </p>
+                            </div>
                         </div>
-                        <div>
-                            <h3 className="text-base md:text-lg font-bold text-gray-900 mb-0.5 md:mb-1">อิสระ 100%</h3>
-                            <p className="text-xs md:text-sm text-gray-600 leading-tight md:leading-relaxed">
-                                Open Source เต็มรูปแบบ<br className="hidden md:block"/>
-                                <span className="text-blue-700 font-semibold block md:inline mt-0.5 md:mt-0">ไม่มีค่า License & Vendor Lock-in</span>
-                            </p>
+                    </div>
+
+                    <div className="bg-gradient-to-br from-white to-purple-50 p-4 md:p-6 rounded-xl md:rounded-2xl shadow border border-purple-100 backdrop-blur-sm hover:shadow-lg transition-all group text-left flex md:block items-center md:items-start">
+                        <div className="flex items-center md:items-start w-full">
+                            <div className="bg-purple-600 text-white p-2 md:p-3 rounded-lg mr-3 md:mr-4 shadow-md group-hover:scale-110 transition-transform shrink-0">
+                                <Wrench size={20} className="md:w-6 md:h-6" />
+                            </div>
+                            <div>
+                                <h3 className="text-base md:text-lg font-bold text-gray-900 mb-0.5 md:mb-1">ปรับแต่งง่าย (Low-Code)</h3>
+                                <p className="text-xs md:text-sm text-gray-600 leading-tight md:leading-relaxed">
+                                    เพิ่มฟิลด์/แก้หน้าจอ ได้เองทันที<br className="hidden md:block"/>
+                                    <span className="text-purple-700 font-semibold block md:inline mt-0.5 md:mt-0">ไม่ต้องพึ่ง Programmer</span>
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div className="bg-gradient-to-br from-white to-purple-50 p-4 md:p-6 rounded-xl md:rounded-2xl shadow border border-purple-100 backdrop-blur-sm hover:shadow-lg transition-all group text-left flex md:block items-center md:items-start">
-                    <div className="flex items-center md:items-start w-full">
-                        <div className="bg-purple-600 text-white p-2 md:p-3 rounded-lg mr-3 md:mr-4 shadow-md group-hover:scale-110 transition-transform shrink-0">
-                            <Wrench size={20} className="md:w-6 md:h-6" />
-                        </div>
-                        <div>
-                            <h3 className="text-base md:text-lg font-bold text-gray-900 mb-0.5 md:mb-1">ปรับแต่งง่าย (Low-Code)</h3>
-                            <p className="text-xs md:text-sm text-gray-600 leading-tight md:leading-relaxed">
-                                เพิ่มฟิลด์/แก้หน้าจอ ได้เองทันที<br className="hidden md:block"/>
-                                <span className="text-purple-700 font-semibold block md:inline mt-0.5 md:mt-0">ไม่ต้องพึ่ง Programmer</span>
-                            </p>
-                        </div>
-                    </div>
-                </div>
             </div>
-
-        </div>
-        </div>
-    )
+            </div>
+        )
     },
 
     // Slide 2: Pain Points
@@ -1165,9 +1167,11 @@ const PresentationDeck = () => {
             <strong>ทางออก:</strong> หากกังวลเรื่อง Technical ให้ตัดปัญหานี้ด้วยการใช้ <strong>Managed Hosting (Cloud)</strong> หรือจ้าง <strong>Partner</strong> มืออาชีพ
         `,
         content: (
-            <div className="h-full flex flex-col justify-center space-y-4 md:space-y-6 overflow-y-auto pb-4">
+            // แก้ไข: เปลี่ยน justify-center -> justify-start md:justify-center
+            // เพิ่ม pt-4 md:pt-0 เพื่อเว้นขอบบนในมือถือ
+            <div className="h-full flex flex-col justify-start md:justify-center space-y-4 md:space-y-6 overflow-y-auto pb-4 pt-4 md:pt-0">
             
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 shrink-0">
                 {/* The Good */}
                 <div className="bg-green-50 p-4 md:p-6 rounded-xl border-t-4 border-green-500">
                     <h3 className="font-bold text-green-800 text-lg md:text-xl mb-2 md:mb-4 flex items-center">
@@ -1194,7 +1198,7 @@ const PresentationDeck = () => {
             </div>
 
             {/* The Verdict Text */}
-            <div className="bg-white p-4 md:p-8 rounded-xl shadow-lg border-l-8 border-blue-600">
+            <div className="bg-white p-4 md:p-8 rounded-xl shadow-lg border-l-8 border-blue-600 shrink-0">
                 <h4 className="font-bold text-gray-800 text-base md:text-lg mb-1 md:mb-2 uppercase tracking-wide">
                 สรุปผล (Conclusion)
                 </h4>
@@ -1297,94 +1301,204 @@ const PresentationDeck = () => {
         )
     },
 
-    // Slide 19: Ecosoft Service
+    // Slide 19: Professional Partners (Ecosoft & CRK)
     {
-        title: "ทางเลือกเมื่อต้องการผู้ช่วยมืออาชีพ",
-        explanation: "หากการติดตั้งเองซับซ้อนเกินไป หรือไม่มีทีม IT: Ecosoft พร้อมให้บริการแบบ One-Stop Service (มีค่าใช้จ่าย)",
+        title: "ทางเลือกผู้ช่วยมืออาชีพ (Professional Partners)",
+        explanation: "ไม่ต้องสู้ลำพัง: ในไทยมีผู้เชี่ยวชาญพร้อมดูแล ทั้ง Ecosoft และ CRK Solution เลือก Partner ที่ใช่สำหรับเรา",
         detailedExplanation: `
-            <strong>ทำไมต้องจ้าง Ecosoft?</strong><br/>
-            แม้ ERPNext จะฟรีค่า License แต่ "ค่าเสียเวลา" และ "ความเสี่ยง" ของเรามีต้นทุน<br/><br/>
+            <strong>ทำไมต้องใช้ Partner?</strong><br/>
+            การจ้างมืออาชีพช่วยลดเวลาการเรียนรู้ (Learning Curve) และรับประกันความสำเร็จของโครงการ<br/><br/>
             
-            <strong>สิ่งที่เราจะได้รับ (Paid Service Value):</strong><br/>
-            • <strong>Thai Localization:</strong> ระบบบัญชี/ภาษีไทยที่ถูกต้องตามกรมสรรพากร (ซึ่งตัว Standard อาจไม่มี)<br/>
-            • <strong>Expertise:</strong> ประสบการณ์กว่า 10 ปี ไม่ต้องลองผิดลองถูกเอง<br/>
-            • <strong>Guarantee:</strong> มี SLA (Service Level Agreement) รับประกันการใช้งาน<br/><br/>
+            <strong>ตัวเลือกในไทย:</strong><br/>
+            • <strong>Ecosoft:</strong> โดดเด่นเรื่องระบบบัญชีไทย (Thai Localization) และประสบการณ์ยาวนาน<br/> ดำเนินการโดย<strong>คุณ กิตติ อุปริพุทธิพงศ์</strong> ผู้พัฒนา Module ภาษีไทยใน ERPNext<br/>
+            • <strong>CRK Solution:</strong> ผู้ให้บริการวางระบบ (Implementation) และให้คำปรึกษาธุรกิจ<br/><br/>
             
-            <strong>เหมาะกับใคร?:</strong> องค์กรที่ต้องการความ "ชัวร์" และต้องการคนรับผิดชอบระบบอย่างเป็นทางการ
+            <strong>คำแนะนำ:</strong> ควรติดต่อทั้ง 2 เจ้าเพื่อเปรียบเทียบ Proposal และเคมีในการทำงาน
         `,
         content: (
-            // แก้ไข: เปลี่ยน justify-center -> justify-start md:justify-center
-            // เพิ่ม pt-2 md:pt-0 เพื่อเว้นขอบบนในมือถือ
             <div className="h-full flex flex-col justify-start md:justify-center space-y-4 md:space-y-6 overflow-y-auto pb-4 pt-2 md:pt-0">
             
-            {/* Pain Point & Solution Header */}
-            <div className="text-center bg-blue-50 p-4 md:p-6 rounded-xl border border-blue-100 shrink-0">
-                <h3 className="text-xl md:text-2xl font-bold text-gray-800 mb-1 md:mb-2">
-                "ทำเองไม่ไหว... ไม่มีทีม IT... หรือต้องการความมั่นใจ?"
+            {/* Header */}
+            <div className="text-center bg-blue-50 p-3 md:p-5 rounded-xl border border-blue-100 shrink-0">
+                <h3 className="text-lg md:text-2xl font-bold text-gray-800 mb-1">
+                "ต้องการทีมงานมืออาชีพดูแล?"
                 </h3>
-                <p className="text-base md:text-lg text-blue-700 font-medium">
-                ให้ <strong>Ecosoft</strong> ดูแลระบบแทนเรา เพื่อให้เราโฟกัสที่ธุรกิจได้เต็มที่
+                <p className="text-sm md:text-base text-blue-700 font-medium">
+                เลือกผู้เชี่ยวชาญในไทยที่มีประสบการณ์จริง เพื่อความมั่นใจสูงสุด
+                </p>
+            </div>
+
+            {/* Partners Grid */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 shrink-0">
+                
+                {/* Partner 1: Ecosoft */}
+                <div className="bg-white p-5 rounded-xl shadow-lg border-t-4 border-green-500 flex flex-col h-full hover:shadow-xl transition">
+                    <div className="flex items-center mb-4 border-b border-gray-100 pb-3">
+                        <div className="bg-green-100 p-3 rounded-full mr-3">
+                            <ShieldCheck className="text-green-600" size={24}/>
+                        </div>
+                        <div>
+                            <h4 className="font-bold text-xl text-gray-800">Ecosoft</h4>
+                            <span className="text-xs text-green-600 font-bold uppercase tracking-wider">Thai Localization Expert</span>
+                        </div>
+                    </div>
+                    <div className="space-y-2 flex-grow">
+                        <div className="flex items-start text-sm text-gray-600">
+                            <Check size={16} className="text-green-500 mr-2 mt-1 shrink-0"/>
+                            <span>เชี่ยวชาญระบบบัญชี/ภาษีไทย</span>
+                        </div>
+                        <div className="flex items-start text-sm text-gray-600">
+                            <Check size={16} className="text-green-500 mr-2 mt-1 shrink-0"/>
+                            <span>ประสบการณ์วางระบบกว่า 10 ปี</span>
+                        </div>
+                        <div className="flex items-start text-sm text-gray-600">
+                            <Check size={16} className="text-green-500 mr-2 mt-1 shrink-0"/>
+                            <span>บริการ Cloud & Maintenance (SLA)</span>
+                        </div>
+                    </div>
+                    <div className="mt-5 pt-3 border-t border-gray-100">
+                        <a href="https://ecosoft.co.th" target="_blank" rel="noreferrer" className="flex items-center justify-center w-full py-2 bg-gray-50 hover:bg-green-50 text-gray-700 hover:text-green-700 font-medium rounded-lg transition text-sm">
+                            <Globe size={16} className="mr-2"/> ecosoft.co.th
+                        </a>
+                    </div>
+                </div>
+
+                {/* Partner 2: CRK Solution */}
+                <div className="bg-white p-5 rounded-xl shadow-lg border-t-4 border-orange-500 flex flex-col h-full hover:shadow-xl transition">
+                    <div className="flex items-center mb-4 border-b border-gray-100 pb-3">
+                        <div className="bg-orange-100 p-3 rounded-full mr-3">
+                            <Wrench className="text-orange-600" size={24}/>
+                        </div>
+                        <div>
+                            <h4 className="font-bold text-xl text-gray-800">CRK Solution</h4>
+                            <span className="text-xs text-orange-600 font-bold uppercase tracking-wider">Implementation Specialist</span>
+                        </div>
+                    </div>
+                    <div className="space-y-2 flex-grow">
+                        <div className="flex items-start text-sm text-gray-600">
+                            <Check size={16} className="text-orange-500 mr-2 mt-1 shrink-0"/>
+                            <span>บริการที่ปรึกษาและวางระบบครบวงจร</span>
+                        </div>
+                        <div className="flex items-start text-sm text-gray-600">
+                            <Check size={16} className="text-orange-500 mr-2 mt-1 shrink-0"/>
+                            <span>โดดเด่นด้าน Training & Support</span>
+                        </div>
+                        <div className="flex items-start text-sm text-gray-600">
+                            <Check size={16} className="text-orange-500 mr-2 mt-1 shrink-0"/>
+                            <span>ช่วยปรับแต่ง Workflow ให้เข้ากับธุรกิจ</span>
+                        </div>
+                    </div>
+                    <div className="mt-5 pt-3 border-t border-gray-100">
+                        <a href="https://www.crksolution.com/" target="_blank" rel="noreferrer" className="flex items-center justify-center w-full py-2 bg-gray-50 hover:bg-orange-50 text-gray-700 hover:text-orange-700 font-medium rounded-lg transition text-sm">
+                            <Globe size={16} className="mr-2"/> crksolution.com
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div className="text-center mt-2 shrink-0">
+                <p className="text-[10px] md:text-xs text-gray-400">
+                    *โลโก้และเครื่องหมายการค้าเป็นลิขสิทธิ์ของบริษัทนั้นๆ
+                </p>
+            </div>
+
+            </div>
+        )
+    },
+
+    // Slide 20: Academic Support (CMU & UP)
+    {
+        title: "การสนับสนุนจากภาคการศึกษา (Academic Support)",
+        explanation: "มั่นใจได้ยิ่งขึ้น: ผนึกกำลัง 2 มหาวิทยาลัยชั้นนำ (CMU & UP) และภาครัฐ ร่วมสร้างนักพัฒนา ERPNext ในไทย",
+        detailedExplanation: `
+            <strong>ความร่วมมือทางวิชาการ (Academic Collaboration):</strong><br/>
+            ระบบนิเวศที่แข็งแกร่ง ขับเคลื่อนโดยคณาจารย์ผู้เชี่ยวชาญ:<br/>
+            
+            <strong>1. Key Instructors:</strong><br/>
+            • <strong>ผศ.ดร.นิรันดร์ พิสุทธอานนท์</strong> (คณะวิศวะฯ มช.) ผู้เชี่ยวชาญที่จัดอบรมมาอย่างต่อเนื่อง<br/>
+            • <strong>อาจารย์เชาวน์ ปอแก้ว</strong> (อาจารย์ประจำสาขา วิศวกรรมซอฟต์แวร์ มหาวิทยาลัยพะเยา)<br/>
+            
+            <strong>2. การสนับสนุนจากภาครัฐ:</strong><br/>
+            • โครงการ "Dev With ERPNext For The Future" โดย <strong>กรมส่งเสริมอุตสาหกรรม (DIPROM)</strong><br/>
+            • มุ่งเน้นสร้าง "Open Source Software" ให้ผู้ประกอบการไทยเข้าถึงได้จริง
+        `,
+        content: (
+            // แก้ไข: ใช้ justify-start เพื่อให้ Mobile ไม่ตกขอบ และเพิ่ม overflow-y-auto
+            <div className="h-full flex flex-col justify-start md:justify-center space-y-4 md:space-y-6 overflow-y-auto pb-4 pt-2 md:pt-0">
+            
+            {/* Header */}
+            <div className="text-center bg-purple-50 p-4 md:p-5 rounded-xl border border-purple-100 shrink-0">
+                <h3 className="text-lg md:text-2xl font-bold text-purple-800 mb-1">
+                "ผนึกกำลังวิชาการ สู่มาตรฐานอุตสาหกรรม"
+                </h3>
+                <p className="text-xs md:text-base text-purple-600 font-medium">
+                มหาวิทยาลัยเชียงใหม่ (CMU) • มหาวิทยาลัยพะเยา (UP) • กรมส่งเสริมอุตสาหกรรม
                 </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 shrink-0">
                 
-                {/* Left: Service Highlights */}
-                <div className="space-y-3 md:space-y-4">
-                    <div className="bg-white p-3 md:p-4 rounded-lg shadow-sm border-l-4 border-green-500 flex items-start">
-                    <div className="bg-green-100 p-2 rounded-full mr-3 shrink-0">
-                        <Check className="text-green-600" size={20}/>
+                {/* Left: Training Course */}
+                <div className="bg-white p-4 md:p-5 rounded-xl shadow-lg border-l-4 border-purple-600 hover:shadow-xl transition group">
+                    <div className="flex items-center mb-3 md:mb-4">
+                    <div className="bg-purple-100 p-2 md:p-3 rounded-full mr-3 md:mr-4 group-hover:scale-110 transition-transform">
+                        <GraduationCap className="text-purple-700" size={24}/> {/* size 24-32 responsive */}
                     </div>
                     <div>
-                        <strong className="text-gray-800 text-base md:text-lg">Thai Localization Expert</strong>
-                        <p className="text-xs md:text-sm text-gray-600">ปรับแต่งระบบบัญชี, ภาษีหัก ณ ที่จ่าย และรายงานภาษีให้ถูกต้องตามมาตรฐานไทย</p>
+                        <h4 className="font-bold text-base md:text-xl text-gray-800">Intensive Training</h4>
+                        <span className="text-[10px] md:text-xs text-purple-600 font-bold uppercase tracking-wider">Dev With ERPNext</span>
                     </div>
                     </div>
+                    <p className="text-xs md:text-sm text-gray-600 mb-4 leading-relaxed">
+                    หลักสูตรสร้างนักพัฒนา (Developer) แบบเข้มข้น สอนตั้งแต่พื้นฐานจนถึงการปรับแต่ง Code โดยความร่วมมือของคณาจารย์จาก มช. และ ม.พะเยา
+                    </p>
                     
-                    <div className="bg-white p-3 md:p-4 rounded-lg shadow-sm border-l-4 border-purple-500 flex items-start">
-                    <div className="bg-purple-100 p-2 rounded-full mr-3 shrink-0">
-                        <Wrench className="text-purple-600" size={20}/>
-                    </div>
-                    <div>
-                        <strong className="text-gray-800 text-base md:text-lg">Implementation & Custom</strong>
-                        <p className="text-xs md:text-sm text-gray-600">วางระบบตั้งแต่ต้นจนจบ และปรับแต่ง Workflow เฉพาะทางด้วยทีมงานประสบการณ์ 10+ ปี</p>
-                    </div>
-                    </div>
-
-                    <div className="bg-white p-3 md:p-4 rounded-lg shadow-sm border-l-4 border-orange-500 flex items-start">
-                    <div className="bg-orange-100 p-2 rounded-full mr-3 shrink-0">
-                        <Headphones className="text-orange-600" size={20}/>
-                    </div>
-                    <div>
-                        <strong className="text-gray-800 text-base md:text-lg">Support & Training</strong>
-                        <p className="text-xs md:text-sm text-gray-600">บริการอบรมพนักงาน และทีม Support คอยช่วยเหลือเมื่อเกิดปัญหา (SLA)</p>
-                    </div>
+                    {/* Links Button Group */}
+                    <div className="mt-2 pt-3 border-t border-gray-100 flex gap-2">
+                        <a href="https://github.com/erp-cmu/training-2025-3" target="_blank" rel="noreferrer" className="flex-1 flex items-center justify-center py-2 bg-gray-800 hover:bg-gray-900 text-white rounded-lg transition text-xs md:text-sm font-bold">
+                            <Github size={16} className="mr-2"/> เอกสารการอบรม
+                        </a>
+                        <a href="https://www.facebook.com/iecmu/posts/pfbid05M572RZNmWpiJ4xrm7tJWR4GRm4UPsHj6M3MtMmZtEiXD7FPHxPu3zgXuvRur7Hxl" target="_blank" rel="noreferrer" className="flex-1 flex items-center justify-center py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition text-xs md:text-sm font-bold">
+                            <Facebook size={16} className="mr-2"/> ภาพบรรยากาศ
+                        </a>
                     </div>
                 </div>
 
-                {/* Right: Contact & Trust */}
-                <div className="bg-gradient-to-br from-gray-800 to-gray-900 text-white p-6 md:p-8 rounded-xl flex flex-col justify-center items-center text-center shadow-xl">
-                    <div className="mb-4 md:mb-6">
-                    <div className="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-white rounded-full mb-3 md:mb-4 shadow-inner">
-                        {/* ใช้ไอคอนแทน Logo หรือใส่ <img src="ecosoft-logo.png" /> ก็ได้ */}
-                        <ShieldCheck size={32} className="text-blue-900 md:w-10 md:h-10"/>
+                {/* Right: Government & Open Source */}
+                <div className="bg-white p-4 md:p-5 rounded-xl shadow-lg border-l-4 border-blue-500 hover:shadow-xl transition group">
+                    <div className="flex items-center mb-3 md:mb-4">
+                    <div className="bg-blue-100 p-2 md:p-3 rounded-full mr-3 md:mr-4 group-hover:scale-110 transition-transform">
+                        <BookOpen className="text-blue-700" size={24}/>
                     </div>
-                    <h3 className="text-2xl md:text-3xl font-bold mb-1">Ecosoft Co., Ltd.</h3>
-                    <p className="text-gray-300 text-xs md:text-sm uppercase tracking-widest">Your ERPNext Partner</p>
+                    <div>
+                        <h4 className="font-bold text-base md:text-xl text-gray-800">Open Education</h4>
+                        <span className="text-[10px] md:text-xs text-blue-600 font-bold uppercase tracking-wider">Supported by DIPROM</span>
                     </div>
-                    
-                    <div className="space-y-2 md:space-y-3 w-full max-w-xs mx-auto">
-                    <a href="mailto:sales@ecosoft.co.th" className="flex items-center justify-center px-4 py-2 md:py-3 bg-blue-600 hover:bg-blue-700 rounded-lg transition text-white font-bold text-sm md:text-base">
-                        <MessageSquare className="mr-2" size={18}/> ติดต่อขอใบเสนอราคา
-                    </a>
-                    <a href="https://ecosoft.co.th" target="_blank" rel="noreferrer" className="flex items-center justify-center px-4 py-2 md:py-3 bg-white/10 hover:bg-white/20 rounded-lg transition text-white text-xs md:text-sm">
-                        <Globe className="mr-2" size={18}/> www.ecosoft.co.th
-                    </a>
                     </div>
-                    
-                    <p className="mt-4 md:mt-6 text-[10px] md:text-xs text-gray-400">
-                    *ค่าบริการขึ้นอยู่กับขอบเขตงาน (Scope) และจำนวนผู้ใช้งาน
-                    </p>
+                    <ul className="space-y-3">
+                    <li className="flex items-start">
+                        <Check className="text-green-500 mr-2 md:mr-3 mt-1 shrink-0" size={18}/>
+                        <div>
+                            <strong className="text-gray-800 text-xs md:text-sm block">ทุนสนับสนุนภาครัฐ</strong>
+                            <p className="text-[10px] md:text-xs text-gray-500">กองพัฒนาดิจิทัลอุตสาหกรรม (กพด.) สนับสนุนให้ SMEs เข้าถึงเทคโนโลยี</p>
+                        </div>
+                    </li>
+                    <li className="flex items-start">
+                        <Check className="text-green-500 mr-2 md:mr-3 mt-1 shrink-0" size={18}/>
+                        <div>
+                            <strong className="text-gray-800 text-xs md:text-sm block">Knowledge Sharing</strong>
+                            <p className="text-[10px] md:text-xs text-gray-500">แจก Slide และคู่มือการอบรมสู่สาธารณะ เพื่อลดความเหลื่อมล้ำ</p>
+                        </div>
+                    </li>
+                    <li className="flex items-start">
+                        <Check className="text-green-500 mr-2 md:mr-3 mt-1 shrink-0" size={18}/>
+                        <div>
+                            <strong className="text-gray-800 text-xs md:text-sm block">Alumni Network</strong>
+                            <p className="text-[10px] md:text-xs text-gray-500">เครือข่ายศิษย์เก่าที่เข้มแข็ง คอยช่วยเหลือกันใน Community</p>
+                        </div>
+                    </li>
+                    </ul>
                 </div>
 
             </div>
@@ -1392,13 +1506,13 @@ const PresentationDeck = () => {
         )
     },
 
-    // Slide 20: Final Conclusion
+    // Slide 21: Final Conclusion (Fix Mobile Scrolling)
     {
         title: "บทสรุป: ปลดล็อกศักยภาพธุรกิจด้วย ERPNext",
         explanation: "วิสัยทัศน์: ให้ ERPNext ดูแลระบบหลังบ้าน เพื่อให้เรามีเวลาโฟกัสกับการเติบโตของธุรกิจ",
         detailedExplanation: `
             <strong>ทำไมต้องเปลี่ยนตอนนี้?</strong><br/>
-            โลกธุรกิจหมุนเร็ว การใช้ Excel หรือโปรแกรมแยกส่วน (Silo) อาจทำให้เราวิ่งตามคู่แข่งไม่ทัน<br/><br/>
+            โลกธุรกิจหมุนเร็ว การใช้ Excel หรือโปรแกรมแยกส่วน (Silo) อาจทำให้เราวิ่งตามคู่แข่งไม่ทัน<br/>
             
             <strong>ERPNext ช่วยเราได้ทันที:</strong><br/>
             • <strong>ลดงานเอกสาร:</strong> เปลี่ยนเวลาที่ต้องทำงานซ้ำซ้อน ไปใช้ในการหาลูกค้าใหม่<br/>
@@ -1406,48 +1520,47 @@ const PresentationDeck = () => {
             • <strong>ลงทุนน้อยแต่ได้มาก:</strong> เริ่มต้นง่ายๆ ไม่ต้องเสี่ยงกับค่า License มหาศาล
         `,
         content: (
-            <div className="flex flex-col justify-center h-full space-y-6 md:space-y-10 text-center overflow-y-auto pb-4">
+            <div className="flex flex-col justify-start md:justify-center min-h-full space-y-6 md:space-y-10 text-center pb-24 md:pb-0 pt-6 md:pt-0">
             
-            <div className="space-y-2 md:space-y-4">
-                <div className="inline-block p-3 md:p-4 bg-blue-50 rounded-full mb-1 md:mb-2">
-                    <Rocket size={48} className="text-blue-600 md:w-16 md:h-16" />
+                <div className="space-y-2 md:space-y-4 shrink-0">
+                    <div className="inline-block p-3 md:p-4 bg-blue-50 rounded-full mb-1 md:mb-2">
+                        <Rocket size={48} className="text-blue-600 md:w-16 md:h-16" />
+                    </div>
+                    <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+                    ให้ ERPNext ดูแลระบบหลังบ้าน<br/>
+                    <span className="text-blue-600">เพื่อให้เราโฟกัสกับการเติบโต</span>
+                    </h2>
+                    <p className="text-sm md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-2">
+                        "เปลี่ยนความซับซ้อนให้เป็นระบบที่ลื่นไหล... เชื่อมโยงทุกฝ่ายเป็นหนึ่งเดียว<br className="hidden md:block"/>
+                        ด้วยเครื่องมือที่ยืดหยุ่นและคุ้มค่าที่สุด"
+                    </p>
                 </div>
-                <h2 className="text-2xl md:text-4xl font-extrabold text-gray-900 leading-tight">
-                ให้ ERPNext ดูแลระบบหลังบ้าน<br/>
-                <span className="text-blue-600">เพื่อให้เราโฟกัสกับการเติบโต</span>
-                </h2>
-                <p className="text-sm md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-                    "เปลี่ยนความซับซ้อนให้เป็นระบบที่ลื่นไหล... เชื่อมโยงทุกฝ่ายเป็นหนึ่งเดียว<br className="hidden md:block"/>
-                    ด้วยเครื่องมือที่ยืดหยุ่นและคุ้มค่าที่สุด"
-                </p>
-            </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto w-full">
-                <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
-                    <TrendingUp className="mx-auto text-green-500 mb-2" size={32}/>
-                    <h4 className="font-bold text-gray-800 text-sm md:text-base">เพิ่มประสิทธิภาพ</h4>
-                    <p className="text-xs md:text-sm text-gray-500">ลดงานซ้ำซ้อน 50%</p>
+                
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto w-full shrink-0 px-2">
+                    <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 transform hover:scale-105 transition-transform duration-300">
+                        <TrendingUp className="mx-auto text-green-500 mb-2" size={32}/>
+                        <h4 className="font-bold text-gray-800 text-sm md:text-base">เพิ่มประสิทธิภาพ</h4>
+                        <p className="text-xs md:text-sm text-gray-500">ลดงานซ้ำซ้อน 50%</p>
+                    </div>
+                    <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 transform hover:scale-105 transition-transform duration-300">
+                        <PieChart className="mx-auto text-purple-500 mb-2" size={32}/>
+                        <h4 className="font-bold text-gray-800 text-sm md:text-base">ตัดสินใจแม่นยำ</h4>
+                        <p className="text-xs md:text-sm text-gray-500">ด้วยข้อมูล Real-time</p>
+                    </div>
+                    <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 transform hover:scale-105 transition-transform duration-300">
+                        <Globe className="mx-auto text-orange-500 mb-2" size={32}/>
+                        <h4 className="font-bold text-gray-800 text-sm md:text-base">ซอฟต์แวร์คุณภาพ</h4>
+                        <p className="text-xs md:text-sm text-gray-500">Open Source ที่ผู้ใช้ทั่วโลกภาคภูมิใจ</p>
+                    </div>
                 </div>
-                <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
-                    <PieChart className="mx-auto text-purple-500 mb-2" size={32}/>
-                    <h4 className="font-bold text-gray-800 text-sm md:text-base">ตัดสินใจแม่นยำ</h4>
-                    <p className="text-xs md:text-sm text-gray-500">ด้วยข้อมูล Real-time</p>
+                <div className="flex flex-col justify-center items-center space-y-3 mt-4 md:mt-8 shrink-0 w-full px-4">
+                    <button className="w-full max-w-sm px-6 py-3 md:py-4 bg-blue-600 text-white rounded-lg font-bold shadow-lg hover:bg-blue-700 hover:scale-105 transition transform flex items-center justify-center text-sm md:text-base">
+                        <Globe className="mr-2" size={18}/> ทดลองใช้ฟรี (Cloud Demo)
+                    </button>
+                    <button className="w-full max-w-sm px-6 py-3 md:py-4 bg-white text-blue-600 border-2 border-blue-600 rounded-lg font-bold shadow-lg hover:bg-blue-50 hover:scale-105 transition transform flex items-center justify-center text-sm md:text-base">
+                        <MessageSquare className="mr-2" size={18}/> ปรึกษาผู้เชี่ยวชาญ
+                    </button>
                 </div>
-                <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100 transform hover:scale-105 transition-transform duration-300">
-                    <Globe className="mx-auto text-orange-500 mb-2" size={32}/>
-                    <h4 className="font-bold text-gray-800 text-sm md:text-base">ซอฟต์แวร์คุณภาพ</h4>
-                    <p className="text-xs md:text-sm text-gray-500">Open Source ที่ผู้ใช้ทั่วโลกภาคภูมิใจ</p>
-                </div>
-            </div>
-
-            <div className="flex justify-center space-x-4 md:space-x-6 mt-4 md:mt-8">
-                <button className="px-6 py-3 md:px-8 md:py-4 bg-blue-600 text-white rounded-lg font-bold shadow-lg hover:bg-blue-700 hover:scale-105 transition transform flex items-center text-sm md:text-base">
-                <Globe className="mr-2" size={18}/> ทดลองใช้ฟรี (Cloud Demo)
-                </button>
-                <button className="px-6 py-3 md:px-8 md:py-4 bg-white text-blue-600 border-2 border-blue-600 rounded-lg font-bold shadow-lg hover:bg-blue-50 hover:scale-105 transition transform flex items-center text-sm md:text-base">
-                <MessageSquare className="mr-2" size={18}/> ปรึกษาผู้เชี่ยวชาญ
-                </button>
-            </div>
             </div>
         )}
     ];
@@ -1463,153 +1576,138 @@ const PresentationDeck = () => {
     };
 
     return (
-        // ใช้ h-[98dvh] เพื่อแก้ปัญหา Address bar ในมือถือบัง
-        <div className="min-h-screen bg-gray-100 p-2 font-sans flex items-center justify-center h-[100dvh] md:h-screen overflow-hidden">
-        <div className="w-full max-w-full bg-white rounded-xl shadow-2xl overflow-hidden flex flex-col h-[98dvh] md:h-[98vh]">
+        <div className="fixed inset-0 bg-gray-100 font-sans flex flex-col h-[100dvh] overflow-hidden">
             
-            {/* Header */}
-            <div className="bg-slate-900 text-white p-3 md:p-4 flex justify-between items-center shrink-0 relative z-10">
-                <div className="flex-1 overflow-hidden">
-                    <h1 className="text-lg md:text-2xl font-bold truncate">{slides[currentSlide].title}</h1>
-                    {slides[currentSlide].subtitle && (
-                    <p className="text-xs md:text-sm text-gray-400 mt-0.5 md:mt-1 truncate">{slides[currentSlide].subtitle}</p>
-                    )}
-                </div>
-            </div>
-
-            {/* Main Content */}
-
-            <div className="flex-grow px-4 pt-4 md:px-8 md:pt-2 pb-0 bg-gray-50 overflow-y-auto relative">
-            {slides[currentSlide].content}
-            </div>
-
-            {/* Explanation Box - แบบขยายได้ */}
-            {slides[currentSlide].explanation && (
-            <div className="bg-yellow-50 border-t border-yellow-200 shrink-0 transition-all duration-300 ease-in-out">
-                <div className="max-w-5xl mx-auto">
-                {/* Header ที่คลิกได้ */}
-                <button 
-                    onClick={() => setExpandedExplanation(!expandedExplanation)}
-                    className="w-full p-3 md:p-4 flex items-start hover:bg-yellow-100 transition cursor-pointer focus:outline-none"
-                >
-                    <div className="bg-yellow-200 p-1.5 md:p-2 rounded-full mr-3 md:mr-4 shrink-0">
-                    <MessageSquare size={16} className="text-yellow-700 md:w-5 md:h-5"/>
-                    </div>
-                    <div className="flex-1 text-left">
-                    <div className="flex items-center justify-between">
-                        <h4 className="font-bold text-yellow-800 text-xs md:text-sm uppercase">
-                        คำอธิบาย
-                        </h4>
-                        {expandedExplanation ? 
-                        <ChevronDown size={16} className="text-yellow-700 md:w-5 md:h-5"/> : 
-                        <ChevronUp size={16} className="text-yellow-700 md:w-5 md:h-5"/>
-                        }
-                    </div>
-                    {/* ซ่อน text ย่อเมื่อขยาย เพื่อประหยัดที่ (Optional: ลบเงื่อนไขออกถ้าอยากให้โชว์ตลอด) */}
-                    {!expandedExplanation && (
-                        <p className="text-gray-700 text-xs md:text-base leading-relaxed mt-0.5 md:mt-1 line-clamp-1">
-                        {slides[currentSlide].explanation}
-                        </p>
-                    )}
-                    </div>
-                </button>
-
-                {/* คำอธิบายแบบละเอียด - แสดงเมื่อขยาย */}
-                {expandedExplanation && (
-                    <div className="px-3 pb-3 pt-0 pl-10 md:px-4 md:pb-4 md:pt-0 md:pl-16">
-                    {/* 👇 แก้ไขจุดที่ 1: กำหนด max-h (ความสูงสูงสุด) และ overflow-y-auto (ให้ scroll ได้)
-                        - max-h-[40vh]: สูงไม่เกิน 40% ของหน้าจอ (ปรับเลขได้)
-                    */}
-                    <div className="bg-white p-3 md:p-4 rounded-lg border-l-4 border-yellow-400 shadow-inner max-h-[30vh] md:max-h-[40vh] overflow-y-auto custom-scrollbar">
-                        
-                        {/* แสดงข้อความหลักก่อน */}
-                        <p className="text-gray-800 font-medium mb-2 text-sm md:text-base">
-                        {slides[currentSlide].explanation}
-                        </p>
-                        
-                        {/* เส้นคั่น (ถ้ามี detailed) */}
-                        {slides[currentSlide].detailedExplanation && <hr className="my-2 border-gray-200"/>}
-
-                        {/* Detailed Explanation */}
-                        {slides[currentSlide].detailedExplanation && (
-                            <div 
-                            className="text-gray-600 text-xs md:text-sm leading-relaxed space-y-2"
-                            dangerouslySetInnerHTML={{ __html: slides[currentSlide].detailedExplanation }}
-                            />
+            {/* Wrapper หลัก - ให้เต็มจอและแบ่งส่วนชัดเจน */}
+            <div className="w-full max-w-full h-full bg-white shadow-2xl flex flex-col relative">
+                
+                {/* --- ส่วนที่ 1: Header (ตรึงอยู่บนสุด) --- */}
+                <div className="bg-slate-900 text-white p-3 md:p-4 flex justify-between items-center shrink-0 z-20 shadow-md">
+                    <div className="flex-1 overflow-hidden pr-2">
+                        <h1 className="text-lg md:text-2xl font-bold truncate">{slides[currentSlide].title}</h1>
+                        {slides[currentSlide].subtitle && (
+                        <p className="text-xs md:text-sm text-gray-400 mt-0.5 md:mt-1 truncate">{slides[currentSlide].subtitle}</p>
                         )}
                     </div>
-                    </div>
-                )}
                 </div>
-            </div>
-            )}
 
-            {/* Controls */}
-            <div className="bg-white p-3 md:p-4 border-t shrink-0 flex items-center justify-between safe-area-bottom relative z-[100]">
-                
-                {/* ปุ่มก่อนหน้า */}
-                <button onClick={prevSlide} disabled={currentSlide === 0}
-                    className={`flex items-center space-x-1 md:space-x-2 px-4 py-2 rounded-lg font-medium transition-colors text-sm md:text-base ${currentSlide === 0 ? 'bg-gray-100 text-gray-400 cursor-not-allowed' : 'bg-gray-100 text-gray-700 hover:bg-gray-200 active:bg-gray-300'}`}>
-                    <ChevronLeft size={18} className="md:w-5 md:h-5" /> <span className="hidden md:inline">ก่อนหน้า</span>
-                </button>
+                {/* --- ส่วนที่ 2: Main Content (เลื่อนได้เฉพาะตรงนี้) --- */}
+                {/* ใช้ flex-1 เพื่อให้กินพื้นที่ที่เหลือทั้งหมด */}
+                <div className="flex-1 overflow-y-auto bg-gray-50 relative scroll-smooth">
+                    <div className="px-4 pt-4 pb-8 md:px-8 md:pt-8 md:pb-12">
+                        {slides[currentSlide].content}
+                    </div>
+                </div>
 
-                {/* 🟢 ตัวเลือกหน้า (ย้ายมาอยู่ตรงกลาง) */}
-                <div className="relative">
-                    <button 
-                        onClick={() => setShowMenu(!showMenu)}
-                        className="flex items-center gap-2 px-3 py-1.5 rounded-lg hover:bg-gray-100 transition-colors"
-                    >
-                        <span className="text-sm font-mono font-bold text-gray-700">
-                            {currentSlide + 1} <span className="text-gray-400">/</span> {slides.length}
-                        </span>
-                        <ChevronUp size={16} className={`text-gray-500 transition-transform duration-200 ${showMenu ? 'rotate-180' : ''}`}/>
+                {/* --- ส่วนที่ 3: Explanation Bar (ถ้ามี) - ตรึงอยู่เหนือปุ่มควบคุม --- */}
+                {slides[currentSlide].explanation && (
+                <div className="bg-yellow-50 border-t border-yellow-200 shrink-0 z-30 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+                    <div className="max-w-5xl mx-auto">
+                        <button 
+                            onClick={() => setExpandedExplanation(!expandedExplanation)}
+                            className="w-full p-3 md:p-4 flex items-start hover:bg-yellow-100 transition cursor-pointer focus:outline-none"
+                        >
+                            <div className="bg-yellow-200 p-1.5 md:p-2 rounded-full mr-3 md:mr-4 shrink-0">
+                                <MessageSquare size={16} className="text-yellow-700 md:w-5 md:h-5"/>
+                            </div>
+                            <div className="flex-1 text-left min-w-0"> {/* min-w-0 ช่วย text truncate */}
+                                <div className="flex items-center justify-between">
+                                    <h4 className="font-bold text-yellow-800 text-xs md:text-sm uppercase">คำอธิบาย</h4>
+                                    {expandedExplanation ? 
+                                    <ChevronDown size={16} className="text-yellow-700 md:w-5 md:h-5"/> : 
+                                    <ChevronUp size={16} className="text-yellow-700 md:w-5 md:h-5"/>
+                                    }
+                                </div>
+                                {!expandedExplanation && (
+                                    <p className="text-gray-700 text-xs md:text-base leading-relaxed mt-0.5 md:mt-1 truncate">
+                                    {slides[currentSlide].explanation}
+                                    </p>
+                                )}
+                            </div>
+                        </button>
+
+                        {/* Expanded Content */}
+                        {expandedExplanation && (
+                            <div className="px-3 pb-3 pt-0 pl-10 md:px-4 md:pb-4 md:pt-0 md:pl-16">
+                                <div className="bg-white p-3 md:p-4 rounded-lg border-l-4 border-yellow-400 shadow-inner max-h-[30vh] overflow-y-auto custom-scrollbar">
+                                    <p className="text-gray-800 font-medium mb-2 text-sm md:text-base">
+                                    {slides[currentSlide].explanation}
+                                    </p>
+                                    {slides[currentSlide].detailedExplanation && <hr className="my-2 border-gray-200"/>}
+                                    {slides[currentSlide].detailedExplanation && (
+                                        <div className="text-gray-600 text-xs md:text-sm leading-relaxed space-y-2"
+                                        dangerouslySetInnerHTML={{ __html: slides[currentSlide].detailedExplanation }}
+                                        />
+                                    )}
+                                </div>
+                            </div>
+                        )}
+                    </div>
+                </div>
+                )}
+
+                {/* --- ส่วนที่ 4: Controls (ตรึงอยู่ล่างสุด) --- */}
+                <div className="bg-white p-3 md:p-4 border-t shrink-0 flex items-center justify-between safe-area-bottom z-40 shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+                    
+                    {/* Prev Button */}
+                    <button onClick={prevSlide} disabled={currentSlide === 0}
+                        className={`flex items-center space-x-1 md:space-x-2 px-4 py-2 rounded-lg font-medium transition-colors text-sm md:text-base active:scale-95 transform ${currentSlide === 0 ? 'bg-gray-100 text-gray-400 cursor-not-allowed' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}`}>
+                        <ChevronLeft size={18} className="md:w-5 md:h-5" /> <span className="hidden md:inline">ก่อนหน้า</span>
                     </button>
 
-                    {/* Popup Menu (เด้งขึ้นด้านบน) */}
-                    {showMenu && (
-                    <>
-                        {/* Backdrop เพื่อปิดเมื่อคลิกข้างนอก */}
-                        <div className="fixed inset-0 z-[-1] cursor-default" onClick={() => setShowMenu(false)}></div>
-                        
-                        <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-64 bg-white rounded-xl shadow-2xl border border-gray-200 overflow-hidden flex flex-col max-h-[50vh]">
-                            <div className="p-2 bg-gray-50 border-b text-xs font-bold text-gray-500 uppercase tracking-wider flex justify-between items-center">
-                                <span>Go to Slide</span>
+                    {/* Page Selector */}
+                    <div className="relative">
+                        <button 
+                            onClick={() => setShowMenu(!showMenu)}
+                            className="flex items-center gap-2 px-3 py-1.5 rounded-lg hover:bg-gray-100 transition-colors active:bg-gray-200"
+                        >
+                            <span className="text-sm font-mono font-bold text-gray-700">
+                                {currentSlide + 1} <span className="text-gray-400">/</span> {slides.length}
+                            </span>
+                            <ChevronUp size={16} className={`text-gray-500 transition-transform duration-200 ${showMenu ? 'rotate-180' : ''}`}/>
+                        </button>
+
+                        {/* Popup Menu */}
+                        {showMenu && (
+                        <>
+                            <div className="fixed inset-0 z-[-1]" onClick={() => setShowMenu(false)}></div>
+                            <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-4 w-64 md:w-72 bg-white rounded-xl shadow-2xl border border-gray-200 overflow-hidden flex flex-col max-h-[50vh]">
+                                <div className="p-2 bg-gray-50 border-b text-xs font-bold text-gray-500 uppercase tracking-wider flex justify-between items-center">
+                                    <span>Go to Slide</span>
+                                </div>
+                                <div className="overflow-y-auto custom-scrollbar py-1">
+                                    {slides.map((slide, index) => (
+                                        <button
+                                        key={index}
+                                        onClick={() => {
+                                            setCurrentSlide(index);
+                                            setShowMenu(false);
+                                            setExpandedExplanation(false);
+                                        }}
+                                        className={`w-full text-left px-3 py-2 text-xs md:text-sm border-b border-gray-50 last:border-0 hover:bg-blue-50 transition-colors flex items-start gap-2
+                                            ${currentSlide === index ? 'bg-blue-50 text-blue-700 font-bold' : 'text-gray-700'}
+                                        `}
+                                        >
+                                            <span className={`mt-0.5 text-[10px] px-1.5 py-0.5 rounded min-w-[20px] text-center ${currentSlide === index ? 'bg-blue-200 text-blue-800' : 'bg-gray-100 text-gray-500'}`}>
+                                            {index + 1}
+                                            </span>
+                                            <span className="line-clamp-1">{slide.title}</span>
+                                        </button>
+                                    ))}
+                                </div>
                             </div>
-                            <div className="overflow-y-auto custom-scrollbar py-1">
-                                {slides.map((slide, index) => (
-                                    <button
-                                    key={index}
-                                    onClick={() => {
-                                        setCurrentSlide(index);
-                                        setShowMenu(false);
-                                        setExpandedExplanation(false);
-                                    }}
-                                    className={`w-full text-left px-3 py-2 text-xs md:text-sm border-b border-gray-50 last:border-0 hover:bg-blue-50 transition-colors flex items-start gap-2
-                                        ${currentSlide === index ? 'bg-blue-50 text-blue-700 font-bold' : 'text-gray-700'}
-                                    `}
-                                    >
-                                        <span className={`mt-0.5 text-[10px] px-1.5 py-0.5 rounded min-w-[20px] text-center
-                                        ${currentSlide === index ? 'bg-blue-200 text-blue-800' : 'bg-gray-100 text-gray-500'}
-                                        `}>
-                                        {index + 1}
-                                        </span>
-                                        <span className="line-clamp-1">{slide.title}</span>
-                                    </button>
-                                ))}
-                            </div>
-                        </div>
-                    </>
-                    )}
+                        </>
+                        )}
+                    </div>
+
+                    {/* Next Button */}
+                    <button onClick={nextSlide} disabled={currentSlide === slides.length - 1}
+                        className={`flex items-center space-x-1 md:space-x-2 px-4 py-2 rounded-lg font-medium transition-colors text-sm md:text-base active:scale-95 transform ${currentSlide === slides.length - 1 ? 'bg-gray-100 text-gray-400 cursor-not-allowed' : 'bg-blue-600 text-white hover:bg-blue-700 shadow-md'}`}>
+                        <span className="hidden md:inline">ถัดไป</span> <ChevronRight size={18} className="md:w-5 md:h-5" />
+                    </button>
                 </div>
 
-                {/* ปุ่มถัดไป */}
-                <button onClick={nextSlide} disabled={currentSlide === slides.length - 1}
-                    className={`flex items-center space-x-1 md:space-x-2 px-4 py-2 rounded-lg font-medium transition-colors text-sm md:text-base ${currentSlide === slides.length - 1 ? 'bg-gray-100 text-gray-400 cursor-not-allowed' : 'bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-800 shadow-md'}`}>
-                    <span className="hidden md:inline">ถัดไป</span> <ChevronRight size={18} className="md:w-5 md:h-5" />
-                </button>
             </div>
-
-        </div>
         </div>
     );
 };
